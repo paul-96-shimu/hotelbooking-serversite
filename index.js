@@ -76,7 +76,7 @@ const verifyFirebaseToken = async (req, res, next) => {
     catch (error) {
         return res.status(401).send({ message: 'Unauthorized: No token provided' });
     }
-    // console.log('token in the middle wear', token)
+  
 
 
 }
@@ -99,14 +99,6 @@ async function run() {
         const hotelBookingCollection = client.db('hotelBooking').collection('hotel');
         const bookingCollection = client.db('Booking').collection('bookingdata');
         const reviewCollection = client.db('review').collection('reviewdata');
-
-        // Hotel bokking api show with rooms route
-
-        // app.get('/hotel', async (req, res) => {
-        //     const cursor = hotelBookingCollection.find();
-        //     const result = await cursor.toArray();
-        //     res.send(result);
-        // })
 
 
 
