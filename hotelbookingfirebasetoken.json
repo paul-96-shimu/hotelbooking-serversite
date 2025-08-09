@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "hotelbooking-787c6",
+  "private_key_id": "804f5022917a40b394e4e2445c93ef31eaa5d397",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDdO5OuTNeNK0Lo\naLbwpBZBo+sbYzPfw7PfRnzLW9AiZahhqgoJzfgk+ky1Y/33habR6iGfuTGG5nz+\nSjgi5FnlAOVn3LN3Jt5EQPmm6/gU6OPEE3HeWiB4KXA2x9sRE3rMJwcvVnGCmcGX\ng2U6J4I4AyxsASSpzMio8lgE+wVyNivUfu0LKDEp15guWBv8H2G/LsZY7bLP4U6M\n+5TYallqgSZjtx7XFe04mpfTtEOWgFCiuo8MlDcwqt4jU0tDBW6p2aPp6/EHaSef\neGzHCHoxy/HwLuB/v14CQ/4KSx40wSdn706CT4lYk8vt19QRlhFlStg3uAZpq+NF\nGo2eVSM5AgMBAAECggEANsD0AAOMpae7W4HvJQe3am+DVLfsssjgz7XGVR5YGOtI\nDUPkUCDl9WDtc0dYJ9awPuvPfpR7KYQKE3WTBy+0//SE0nvQ/wBjqkjagPGN6L7r\nADA/0mRD/PlkiGpWUZecoMJYCONAHK6pNzKR7x6wH+TJLcHqrQu97fJszm7CHk3M\nDrLX2W3Qats/LyEgIspXnFEtSWDcFYXN2fQkm8SbecihpL1NWH/qDONb9HilMqLO\nTX7hMERgol6bY3eYbozuSUKDhREZxrJwXvo5t7sP+oBq0uY8iYZhD4Ytmr2p37mo\n64jhKUCIEXxZhlT5ZK69p+fUrE2QpTdQs5/U2Jjo8QKBgQD3nL7YTM6Vi0bNa/D/\nXjjo04QBPTF5xAXwBZzBOKV841Pan64lJypKuqGINDVEWzKvUw9IyewdAKPSkuDU\n64X1vpJhsisAIzZzLr11cOwvxrAOoZaG6uvyipXN/v4IxPCM9pQVJuimMj4onLvr\nsvtpArmDnzpSo81BFmZ8l/sd4wKBgQDkuhJtkN5oiPrSTDcET/TUGrAcYSWA+qe8\nubfdiYcBCy8ixYD0zC8E9xnQLZi6fgicsqQpS9lk5Hh3K+Tb4x/Qcs9b2yEb81ip\nbtvIpqeQeFxC9nI6JTnHa7KGpYtCTTnVg/OtO88pEW5muyGYCiGo+X4hE/EXqrk6\nqa0NKsBFMwKBgQCrdmlZUuaC+60Ntr9ttotl/oIccYl/LlSGPvyreFRwROLeM1Dd\n/V713ILa1HxGV3ijm7qrxtevxa+rs3XpOybKYyruZ/gK4ldkL2uWlZmYA9gKaa7Y\nwnicvYa63OaAoA+LLXyhoQ3deFE+wjoHHyulLfPUx0AV1cPeXGqfwIZtzQKBgEYi\nyIPQaGKlnkPeGwC3g9uGU3pgT5+9PLIiQL8t7LflNg7zgRePhNuA6elsEekdvIZQ\nQQZou8C0Tjw8uXCztI22pt8D0qM/e3B5Dev5Lmief6wI5f3ubEk6PQQMvycVhyZx\nz8bPEDcHoVLfDu4QLUIjPwnlk4guUZ4raWUgNtUBAoGAS1hJhWr773yb+gdbdk9r\niCI31CaVrXiLU/2RvFstCpHepxmzvom/AL9cU98xLhGDT3KCEo7xjN3SYBZ2G707\n9QJbz/T4LASVXLrvcAOFSS40DuNYLymx8CDHRyF31Ah9GMvl6cS2OmGH+Is2guS7\nDfn7uTlTNbQHg97OFV2tqSk=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@hotelbooking-787c6.iam.gserviceaccount.com",
+  "client_id": "114703737595407229884",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40hotelbooking-787c6.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
